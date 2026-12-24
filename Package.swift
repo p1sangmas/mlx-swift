@@ -240,6 +240,9 @@ let noCudaCmlxExcludes = [
             "mlx/mlx/backend/cpu/jit_compiler.cpp",
             "mlx/mlx/distributed/jaccl/no_jaccl.cpp",
 
+            // replaced by mlx-conditional/fast_conditional.cpp (faster attention fallback)
+            "mlx/mlx/fast.cpp",
+
             // opt-out of these backends (using metal)
             "mlx/mlx/backend/no_gpu",
             "mlx/mlx/backend/no_cpu",
